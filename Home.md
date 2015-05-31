@@ -22,3 +22,6 @@ What has been done before with (data) workflows?
 ### Workflow management
 - [Format Policy Registry](https://www.archivematica.org/wiki/Format_policies)
 > Manage format policies for preservation events such as normalization, transcription, extraction, characterization and format identification
+
+- [BPEL Designer](https://eclipse.org/bpel/) and others
+> Support for the definition, authoring, editing, deploying, testing and debugging of WS-BPEL 2.0 processes, [...] a vendor-neutral specification being developed by OASIS to specify business processes as a set of interactions between web services.
