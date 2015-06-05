@@ -19,6 +19,15 @@ What has been done before with (data) workflows?
 - [noflo](https://noflojs.org)
 > NoFlo is an implementation of flow-based programming for JavaScript running on both Node.js and the browser.
 
+- [airflow](https://github.com/airbnb/airflow)
+> AirFlow is a system to programmatically author, schedule and monitor data pipelines.
+
+- [luigi](https://github.com/spotify/luigi)
+> Luigi is a Python package that helps you build complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization, handling failures, command line integration, and much more.
+
+- [Cloud DataFlow](https://cloud.google.com/dataflow/what-is-google-cloud-dataflow)
+
+
 ### Workflow management
 - [Format Policy Registry](https://www.archivematica.org/wiki/Format_policies)
 > Manage format policies for preservation events such as normalization, transcription, extraction, characterization and format identification
